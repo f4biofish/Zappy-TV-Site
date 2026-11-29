@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zappy TV: tus listas M3U y Xtream en la TV, el celular y la PC</title>
-<meta name="description" content="Zappy TV es un reproductor de listas M3U y Xtream para Android TV, Fire TV, celulares Android y Windows. TV en vivo con guía, películas y series organizadas. No incluye canales.">
+<meta name="description" content="Zappy TV es un reproductor ligero de listas M3U y Xtream para Android TV, Fire TV, celulares Android y Windows, con favoritos y progreso sincronizados entre dispositivos. No incluye canales.">
 <meta name="theme-color" content="#0D0C17">
 <link rel="canonical" href="https://zappytv.app.br/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://zappytv.app.br/">
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:url" content="https://zappytv.app.br/es/">
 <meta property="og:title" content="Zappy TV: tus listas M3U y Xtream en la TV, el celular y la PC">
-<meta property="og:description" content="Reproductor de listas M3U y Xtream para Android TV, Fire TV, celulares Android y Windows. TV en vivo con guía, películas y series organizadas.">
+<meta property="og:description" content="Reproductor de listas M3U y Xtream ligero incluso en el Fire Stick, con favoritos y progreso sincronizados entre TV, celular y PC.">
 <meta property="og:image" content="https://zappytv.app.br/assets/compartilhar.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -75,6 +75,24 @@ h1{font-weight:800;font-size:clamp(38px,4.4vw,60px);line-height:1.04;letter-spac
 .plataformas .caixa{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 44px;color:#CFCDE0;font-size:15px}
 .plataformas .caixa>span{display:inline-flex;align-items:center;gap:10px}
 .rotulo{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--fraco)}
+/* Pontos fortes */
+.fortes{display:flex;flex-wrap:wrap;gap:10px}
+.fortes a{display:inline-flex;align-items:center;gap:8px;background:#141228;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--texto);min-height:40px}
+.fortes a:hover{border-color:var(--ciano)}
+.fortes svg{color:var(--ciano);flex:none}
+#diferenciais{padding-bottom:0}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.forte{background:linear-gradient(180deg,#1B1835 0%,var(--cartao) 60%);border:1px solid var(--linha2);border-radius:24px;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:18px}
+.forte .arte{height:120px;display:flex;align-items:center}
+.forte .arte svg{height:100%;width:auto;max-width:100%}
+.forte h3{font-size:clamp(24px,2.4vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.forte>p{color:var(--suave);font-size:17px}
+.forte ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.forte li{display:flex;gap:10px;align-items:flex-start;color:#DCDAEA}
+.forte li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--ciano) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230D0C17' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.forte .rodape{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:auto;padding-top:6px}
+.forte .link{color:var(--roxo);font-size:15px;text-decoration:underline}
+.forte .marcador{font-size:12px;font-weight:600;color:var(--suave);border:1px solid var(--borda);border-radius:999px;padding:3px 10px}
 /* Seções */
 .secao{padding-top:112px;padding-bottom:112px;display:flex;flex-direction:column;gap:52px}
 .cabeca{display:flex;flex-direction:column;gap:14px;max-width:640px}
@@ -162,10 +180,11 @@ footer nav a{color:var(--suave)}
 <section id="topo" class="topo">
 <div class="caixa">
 <div class="topo-texto">
-<a class="novo" href="sincronizacion/"><b>Nuevo</b>Sincroniza favoritos entre dispositivos<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="novo" href="sincronizacion/"><b>Nuevo</b>Empieza en la TV, sigue en el celular<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <span class="selo">En la TV, el celular y la computadora</span>
 <h1>Tu lista, organizada <span class="degrade">como debe ser.</span></h1>
-<p class="lead">Abre tu lista M3U o inicia sesión en tu servidor Xtream y ve todo separado en TV en vivo, guía, películas y series. Hecho para el control remoto, ligero incluso en dispositivos sencillos.</p>
+<p class="lead">Abre tu lista M3U o inicia sesión en tu servidor Xtream y ve todo separado en TV en vivo, guía, películas y series. Ligero incluso en dispositivos sencillos y con todo sincronizado entre la TV, el celular y la PC.</p>
+<div class="fortes" aria-label="Puntos fuertes"><a href="#diferenciais"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></svg>Ligero incluso en el Fire Stick</a><a href="#diferenciais"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4"/></svg>Sincroniza TV, celular y PC</a></div>
 <!--
   LINKS DAS LOJAS: enquanto o app não estiver publicado, cada botão é um <span class="... breve">.
   Quando publicar, troque o <span> por <a href="LINK" target="_blank" rel="noopener"> e tire "breve" e a etiqueta.
@@ -206,6 +225,46 @@ footer nav a{color:var(--suave)}
 </div>
 </section>
 
+<section id="diferenciais" class="caixa secao">
+<div class="cabeca">
+<span class="rotulo">Por qué Zappy TV</span>
+<h2>Ligero en cada dispositivo. <span class="degrade">Igual en todos.</span></h2>
+</div>
+<div class="duas">
+<div class="forte">
+<div class="arte"><svg viewBox="0 0 260 120" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="14" width="150" height="88" rx="10" stroke="#36325A" stroke-width="3"/>
+<rect x="20" y="26" width="126" height="64" rx="5" fill="#0D0C17"/>
+<path d="M30 40h50M30 54h70M30 68h40" stroke="#36325A" stroke-width="6"/>
+<rect x="26" y="34" width="62" height="12" rx="4" stroke="#22D3EE" stroke-width="2.5"/>
+<rect x="176" y="70" width="70" height="20" rx="10" stroke="#A78BFA" stroke-width="3"/>
+<path d="M192 80h14" stroke="#A78BFA" stroke-width="3"/>
+<path d="M214 8 196 36h16l-6 24 22-32h-16z" fill="#22D3EE"/>
+</svg></div>
+<h3>Ligero y rápido de verdad</h3>
+<p>Hecho desde el principio para Fire Stick y TV Box sencillos, donde la memoria y el procesador son pocos.</p>
+<ul><li>Abre rápido y cambia de canal sin trabarse</li><li>Navegación fluida con el control remoto, incluso con listas grandes</li><li>Ocupa poco espacio en el dispositivo</li></ul>
+</div>
+<div class="forte">
+<div class="arte"><svg viewBox="0 0 260 120" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="6" y="20" width="92" height="58" rx="7" stroke="#A78BFA" stroke-width="3"/>
+<path d="M38 92h28" stroke="#A78BFA" stroke-width="3"/>
+<rect x="116" y="34" width="34" height="62" rx="7" stroke="#22D3EE" stroke-width="3"/>
+<path d="M129 88h8" stroke="#22D3EE" stroke-width="3"/>
+<rect x="170" y="26" width="84" height="54" rx="6" stroke="#A78BFA" stroke-width="3"/>
+<path d="M196 98h32M212 80v18" stroke="#A78BFA" stroke-width="3"/>
+<path d="M60 14c22-14 60-14 74 12M150 22c10-14 34-14 48-2" stroke="#22D3EE" stroke-width="2.5" stroke-dasharray="2 7"/>
+<path d="M30 40l6 6 12-12M200 44l6 6 12-12" stroke="#22D3EE" stroke-width="3"/>
+<path d="M126 52l6 6 10-10" stroke="#22D3EE" stroke-width="3"/>
+</svg></div>
+<h3>Todo igual en todos los dispositivos</h3>
+<p>Empieza una película en la TV y termínala en el celular. Marca un favorito en la PC y aparece en la sala.</p>
+<ul><li>Favoritos, Seguir viendo y Últimos canales se sincronizan solos</li><li>Sin archivo de respaldo para exportar e importar</li><li>Tú eliges qué se sincroniza en cada dispositivo</li><li>El servidor nunca ve tu lista, tu usuario ni tu contraseña</li></ul>
+<div class="rodape"><a class="link" href="sincronizacion/">Mira cómo activarla</a><span class="marcador">Versión completa</span></div>
+</div>
+</div>
+</section>
+
 <section id="recursos" class="caixa secao">
 <div class="cabeca">
 <span class="rotulo">Funciones</span>
@@ -230,7 +289,7 @@ footer nav a{color:var(--suave)}
 <div class="recurso">
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="5"/><circle cx="12" cy="8" r="2"/><path d="M12 14v3"/></svg>
 <h3>Hecho para el control remoto</h3>
-<p>Navegación rápida con las flechas, ligera y fluida incluso en TV Box y Fire Stick.</p>
+<p>Todo se navega con las flechas, con el foco siempre visible. Sin teclado y sin mouse.</p>
 </div>
 <div class="recurso">
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="13" height="10" rx="1.5"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M5 19h7"/></svg>
@@ -241,12 +300,6 @@ footer nav a{color:var(--suave)}
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-7M17 21v-1"/></svg>
 <h3>Activa la TV desde el celular</h3>
 <p>Nada de escribir contraseñas con el control: escanea el código QR de la pantalla con el celular y listo.</p>
-</div>
-<div class="recurso largo">
-<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4"/></svg>
-<h3>Sincronización entre dispositivos</h3>
-<p>Los mismos Favoritos, Seguir viendo y Últimos canales en la TV, el celular y la PC. Tú eliges qué se sincroniza en cada dispositivo.</p>
-<a class="link" href="sincronizacion/">Mira cómo activarla</a>
 </div>
 </div>
 </section>
