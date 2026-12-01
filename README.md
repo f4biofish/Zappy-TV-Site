@@ -25,6 +25,7 @@ Não tem build nem dependência: é HTML e CSS puros. Para ver no PC, abra o `in
 | `robots.txt`, `.nojekyll` | Para buscadores, e para o Pages servir os arquivos como estão |
 | `LICENCAS.md` | Licença da fonte |
 | `teste/`, `en/test/`, `es/prueba/` | Página temporária dos testadores (veja abaixo) |
+| `enviar/` | Endereço curto que a TV mostra em "Receber pelo celular": redireciona para `/enviar` do servidor, com o código `?c=` (noindex, fora do sitemap) |
 | `en/`, `es/` | As mesmas páginas em inglês e espanhol (`index.html`, `termos.html`, `licencas.html`) |
 
 ## Idiomas
