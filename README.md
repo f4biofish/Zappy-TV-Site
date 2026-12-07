@@ -26,8 +26,6 @@ Não tem build nem dependência: é HTML e CSS puros. Para ver no PC, abra o `in
 | `LICENCAS.md` | Licença da fonte |
 | `teste/`, `en/test/`, `es/prueba/` | Página temporária dos testadores (veja abaixo) |
 | `enviar/` | Endereço curto que a TV mostra em "Receber pelo celular": redireciona para `/enviar` do servidor, com o código `?c=` (noindex, fora do sitemap) |
-| `versoes.json` | Versão mais nova de cada plataforma, que o app consulta 1x por dia (veja "Arquivo de versões") |
-| `scripts/atualizar-versoes.ps1` | Atualiza o `versoes.json` a cada lançamento (calcula SHA-256 e tamanho) |
 | `en/`, `es/` | As mesmas páginas em inglês e espanhol (`index.html`, `termos.html`, `licencas.html`) |
 
 ## Idiomas
@@ -62,7 +60,6 @@ Links:
   Revisão feita em 21/11/2026: o avcodec do VLC 3.0.21 é "LGPL version 2.1 or later". Ao trocar a versão do VLC,
   repetir a checagem (ver `docs/LICENCAS.md` no repositório do app) e atualizar `licencas.html`.
   A cada versão nova: atualizar versão, tamanho e SHA-256 no cartão do Windows nos três `index.html`.
-  E rodar `scripts/atualizar-versoes.ps1` (seção "Arquivo de versões") para o app avisar os usuários.
 
 ## Cuidados
 
@@ -85,34 +82,3 @@ nos três `index.html`; se algum mudar, troque nos três.
 **Depois do lançamento:** substitua o conteúdo dos três arquivos por um redirecionamento para a página
 inicial do mesmo idioma (por exemplo `<meta http-equiv="refresh" content="0; url=/">` com `noindex`),
 para quem tiver o link antigo não cair numa página desatualizada.
-
-## Arquivo de versões
-
-`versoes.json` diz ao app qual é a versão mais nova de cada plataforma. O app lê
-`https://zappytv.app.br/versoes.json` no máximo uma vez por dia e, se houver versão nova, mostra o aviso.
-
-| Plataforma | O que o app faz com ela |
-|---|---|
-| `windows` | Baixa o MSI do `url`, confere o `sha256` e abre o instalador |
-| `firetv-direto` | Fire TV instalada pelo Downloader: baixa o APK, confere o `sha256` e instala (ainda não existe) |
-| `google` | Só avisa; quem atualiza é a Play. Só mudar depois que a versão estiver liberada na Play |
-| `amazon` | Só avisa; quem atualiza é a Appstore. Só mudar depois que a Amazon aprovar |
-
-Cada plataforma tem o canal `estavel` (todo mundo) e, quando houver, `beta` (só aparelhos com
-"Receber versões de teste" ligado; o app usa o maior `codigo` entre os dois). `codigo` é o versionCode
-(no Windows, o mesmo número do Android daquela versão). `minimo`, opcional, é o código mais antigo que
-ainda funciona: abaixo dele o aviso não pode ser dispensado.
-
-Para atualizar, no PowerShell, na pasta do site:
-
-```powershell
-# Windows estável (depois de criar o release windows-vX.Y.Z com o MSI)
-.\scripts\atualizar-versoes.ps1 -Plataforma windows -Versao 0.1.9 -Codigo 10 -Arquivo C:\caminho\ZappyTV-windows.msi
-# Beta (release marcado como pre-release, que não muda o botão do site)
-.\scripts\atualizar-versoes.ps1 -Plataforma windows -Canal beta -Versao 0.1.10-beta.1 -Codigo 11 -Arquivo .\ZappyTV-windows.msi
-# Lojas
-.\scripts\atualizar-versoes.ps1 -Plataforma google -Versao 0.1.9 -Codigo 10
-git diff versoes.json
-```
-
-O formato do arquivo é fixo (`"formato": 1`). Não renomear campos: versões antigas do app deixariam de entender.
