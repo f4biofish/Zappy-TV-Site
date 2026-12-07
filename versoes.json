@@ -8,14 +8,7 @@
                                                         "url":  "https://github.com/f4biofish/Zappy-TV-Site/releases/download/windows-v0.1.8/ZappyTV-windows.msi",
                                                         "sha256":  "8c804c191dd239555c25b7ec9510975672c1c31f296c2849ac185bd64461b9db",
                                                         "tamanhoMb":  86
-                                                    },
-                                        "beta":  {
-                                                     "versao":  "0.1.10-beta.1",
-                                                     "codigo":  11,
-                                                     "url":  "https://github.com/f4biofish/Zappy-TV-Site/releases/download/windows-v0.1.10-beta.1/ZappyTV-windows.msi",
-                                                     "sha256":  "fc2f8d365f0f29bdd891eda32ccce4daf2ac6c6ec3b015a3c3f34d1f638a5b24",
-                                                     "tamanhoMb":  94
-                                                 }
+                                                    }
                                     },
                         "google":  {
                                        "estavel":  {
