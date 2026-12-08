@@ -146,7 +146,14 @@ footer nav a{color:var(--suave)}
 <span>© 2026 Zappy TV. Todos los derechos reservados.</span>
 </div>
 </footer>
-<!-- Contador de acessos (temporário): só soma +1 por dia no servidor do Zappy, sem IP nem cookie. Veja o README. -->
-<img src="https://iptv-licencas-fxz6sddhfa-uk.a.run.app/contador/teste-es" width="1" height="1" alt="" referrerpolicy="no-referrer" style="position:absolute;left:-9999px">
+<!-- Contador de acessos (temporário, 08/12): só soma +1 por passo e por dia no servidor do Zappy, sem IP nem cookie. Robôs e pré-carregamentos não contam. Veja o README. -->
+<script>
+(function(){var u="https://iptv-licencas-fxz6sddhfa-uk.a.run.app/contador/teste-es/",o=/[?&](fbclid|utm_source)=/.test(location.search)?"anuncio":"outros",f={},v=0;
+function e(n){if(f[n])return;f[n]=1;var x=u+n+"?o="+o;try{if(navigator.sendBeacon&&navigator.sendBeacon(x))return}catch(_){}try{fetch(x,{method:"POST",mode:"no-cors",keepalive:true})}catch(_){}}
+function w(){if(v||document.visibilityState!=="visible")return;v=1;e("visita");setTimeout(function(){if(document.visibilityState==="visible")e("leu")},10000)}
+var m=[["groups.google.com","grupo"],["/apps/testing/","ativar"],["/store/apps/details","play"],["docs.google.com/forms","formulario"]];
+document.addEventListener("click",function(t){var a=t.target&&t.target.closest&&t.target.closest("a[href]");if(!a)return;for(var i=0;i<m.length;i++)if(a.href.indexOf(m[i][0])>=0)e(m[i][1])},true);
+document.addEventListener("visibilitychange",w);w()})();
+</script>
 </body>
 </html>
