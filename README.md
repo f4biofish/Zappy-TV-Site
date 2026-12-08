@@ -75,9 +75,12 @@ Durante o teste fechado da Google Play existe uma página só para quem recebe o
 (`noindex`), fora do `sitemap.xml` e fora do menu. Os links (grupo, ativar teste, Play e formulário) estão
 nos três `index.html`; se algum mudar, troque nos três.
 
-**Contador de acessos:** cada página carrega uma imagem de 1 pixel do servidor de licenças
-(`/contador/teste-pt`, `-en`, `-es`), que só soma +1 no dia. Os números aparecem no Painel do dono
-(`/painel` no servidor). Não guarda IP nem cookie. Para desligar, apague o `<img>` do fim das três páginas.
+**Contador de acessos (funil, desde 08/12/2026):** um script pequeno no fim das três páginas avisa o servidor
+de licenças (`POST /contador/teste-pt/{passo}`, `-en`, `-es`) quando a página aparece de fato na tela (`visita`),
+quando fica 10 s visível (`leu`) e quando a pessoa toca em cada botão (`grupo`, `ativar`, `play`, `formulario`),
+uma vez por abertura. Link com `fbclid`/`utm_source` conta como "anúncio". Robôs e pré-carregamentos não contam.
+Os números aparecem no Painel do dono (`/painel` no servidor). Não guarda IP nem cookie. Para desligar,
+apague o `<script>` do fim das três páginas.
 
 **Depois do lançamento:** substitua o conteúdo dos três arquivos por um redirecionamento para a página
 inicial do mesmo idioma (por exemplo `<meta http-equiv="refresh" content="0; url=/">` com `noindex`),
