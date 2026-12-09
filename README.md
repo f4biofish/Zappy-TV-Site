@@ -75,6 +75,11 @@ Durante o teste fechado da Google Play existe uma página só para quem recebe o
 (`noindex`), fora do `sitemap.xml` e fora do menu. Os links (grupo, ativar teste, Play e formulário) estão
 nos três `index.html`; se algum mudar, troque nos três.
 
+A página é enxuta de propósito (09/12/2026): três passos com botão logo na primeira tela, e o formulário dos
+14 dias fica nas Dúvidas ("Já passei dos 14 dias"). No 14º dia, mande o link do formulário por e-mail ao grupo.
+Quem abre pelo navegador interno do Instagram ou do Facebook vê um aviso com o botão **Abrir no Chrome**
+(nesse navegador não há login do Google, e o grupo e o teste pedem login).
+
 **Contador de acessos (funil, desde 08/12/2026):** um script pequeno no fim das três páginas avisa o servidor
 de licenças (`POST /contador/teste-pt/{passo}`, `-en`, `-es`) quando a página aparece de fato na tela (`visita`),
 quando fica 10 s visível (`leu`) e quando a pessoa toca em cada botão (`grupo`, `ativar`, `play`, `formulario`),
