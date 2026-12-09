@@ -39,25 +39,14 @@ header{border-bottom:1px solid var(--linha)}
 header .caixa{padding-top:18px;padding-bottom:18px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .idiomas{display:flex;gap:4px;font-size:13px;font-weight:600;letter-spacing:.04em}.idiomas a{color:var(--fraco);padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}.idiomas a[aria-current]{color:var(--texto)}
 .topo{background:radial-gradient(ellipse 80% 70% at 15% 0%,#241E45 0%,var(--fundo) 70%)}
-.topo .caixa{padding-top:72px;padding-bottom:56px;display:flex;flex-direction:column;gap:24px}
+.topo .caixa{padding-top:44px;padding-bottom:28px;display:flex;flex-direction:column;gap:16px}
 .selo{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--borda);border-radius:999px;padding:6px 14px;font-size:13px;color:#CFCDE0;letter-spacing:.02em}
 .selo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ciano)}
 h1{font-weight:800;font-size:clamp(36px,5.4vw,56px);line-height:1.06;letter-spacing:-.035em}
 .degrade{background:linear-gradient(90deg,var(--roxo),var(--ciano));-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{font-size:18px;color:var(--suave);max-width:680px}
-.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
-.cartao{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
-.cartao h2{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--ciano);font-weight:600}
-.premio{border-color:#3B2F6E;background:linear-gradient(135deg,#1E1838,#14223A)}
-.premio p{font-size:18px}
-.cartao ul{padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;color:var(--suave)}
-.cartao li{padding-left:22px;position:relative}
-.cartao li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--roxo)}
-.cartao li.nao::before{background:none;border:1.5px solid var(--fraco)}
 .secao{padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;gap:28px}
-.cabeca{display:flex;flex-direction:column;gap:10px}
 h2.grande{font-weight:800;font-size:clamp(28px,3.6vw,40px);line-height:1.1;letter-spacing:-.03em}
-.cabeca p{color:var(--suave)}
 ol.passos{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
 .passo{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;padding:24px;display:grid;grid-template-columns:56px 1fr;gap:6px 18px;align-items:start}
 .num{grid-row:span 3;width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;color:var(--fundo)}
@@ -66,9 +55,6 @@ ol.passos{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;
 .passo p b{color:var(--texto);font-weight:600}
 .acao{justify-self:start;margin-top:10px;display:inline-flex;align-items:center;gap:10px;background:var(--ciano);color:var(--fundo);font-weight:600;padding:12px 22px;border-radius:12px;min-height:48px}
 .acao:hover{background:#5FE0F3}
-.dica{background:none;border:1px dashed var(--borda)}
-.dica h2{color:var(--roxo)}
-.dica p{color:var(--suave)}.dica b{color:var(--texto)}
 .alerta{display:flex;gap:12px;align-items:flex-start;border-left:3px solid #F5B84B;background:#1D1A2C;border-radius:0 12px 12px 0;padding:16px 20px;color:#E8E5F5}
 details{border-top:1px solid var(--linha2);padding:20px 0}
 details:last-of-type{border-bottom:1px solid var(--linha2)}
@@ -82,7 +68,11 @@ footer{border-top:1px solid var(--linha);margin-top:24px}
 footer .caixa{padding-top:36px;padding-bottom:36px;display:flex;flex-direction:column;gap:16px;font-size:14px;color:var(--fraco)}
 footer nav{display:flex;flex-wrap:wrap;gap:10px 24px}
 footer nav a{color:var(--suave)}
-@media (max-width:560px){.topo .caixa{padding-top:44px;padding-bottom:40px}.passo{grid-template-columns:1fr;padding:20px}.num{grid-row:auto;width:44px;height:44px;font-size:20px;border-radius:12px}.acao{justify-self:stretch;justify-content:center}.secao{padding-top:44px;padding-bottom:44px}}
+.req{font-size:15px;color:var(--suave)}.req b{color:var(--texto);font-weight:600}
+.inapp{border:1px solid #F5B84B;background:#1D1A2C;border-radius:14px;padding:18px 20px;color:#E8E5F5;display:flex;flex-direction:column;gap:6px}.inapp[hidden]{display:none}.inapp b{font-weight:600}
+.secao.passos-secao{padding-top:28px}
+details a.link{color:var(--roxo);text-decoration:underline}
+@media (max-width:560px){.topo .caixa{padding-top:28px;padding-bottom:20px}.inapp{padding:16px}.passo{grid-template-columns:1fr;padding:20px}.num{grid-row:auto;width:44px;height:44px;font-size:20px;border-radius:12px}.acao{justify-self:stretch;justify-content:center}.secao{padding-top:44px;padding-bottom:44px}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
@@ -100,34 +90,29 @@ footer nav a{color:var(--suave)}
 <div class="caixa">
 <span class="selo">Teste fechado na Google Play</span>
 <h1>Teste o Zappy TV <span class="degrade">e ganhe 6 meses grátis.</span></h1>
-<p class="lead">O Zappy TV é um reprodutor leve para Android TV, Google TV e celular Android. Ele não traz canais: você usa a lista M3U ou Xtream do provedor que já contrata. Para publicar na Google Play, preciso de pessoas testando por 14 dias.</p>
-<div class="duas">
-<div class="cartao premio"><h2>Sua recompensa</h2><p>Quem ficar os 14 dias e responder o formulário ganha <b>6 meses da versão completa</b>, em até 5 aparelhos.</p></div>
-<div class="cartao"><h2>Quem pode participar</h2><ul><li>Celular Android 7.0 ou mais novo, ou TV com Android TV ou Google TV</li><li>Uma conta Google (a mesma da Play Store)</li><li class="nao">Fire TV ainda não conta: ela instala pela Amazon, e o teste é da Google Play</li></ul></div>
-</div>
+<p class="lead">Instale, use por 14 dias e ajude o app a chegar na Google Play. Entrar leva 3 minutos.</p>
+<p class="req">Precisa de: <b>Android</b> (celular ou TV) · <b>conta Google</b> · <b>sua lista M3U ou Xtream</b></p>
+<div class="inapp" id="inapp" hidden><span><b>Abra esta página no Chrome.</b> O navegador do Instagram e do Facebook não entra na sua conta Google, e os passos abaixo não funcionam aqui.</span><a class="acao" id="abrir-chrome" href="#">Abrir no Chrome</a></div>
 </div>
 </section>
 
-<section class="caixa secao" aria-labelledby="como">
-<div class="cabeca"><h2 class="grande" id="como">Como entrar</h2><p>Leva uns 3 minutos. Faça os passos na ordem, sempre com a mesma conta Google.</p></div>
+<section class="caixa secao passos-secao" aria-label="Como entrar">
 <ol class="passos">
-<li class="passo"><span class="num" style="background:#A78BFA" aria-hidden="true">1</span><h3><span class="sr">Passo 1: </span>Entre no grupo de testadores</h3><p>Abra o grupo e toque em <b>Participar do grupo</b>. É ele que libera o seu acesso ao teste.</p><a class="acao" href="https://groups.google.com/g/testadores-zappy-tv" target="_blank" rel="noopener">Entrar no grupo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-<li class="passo"><span class="num" style="background:#8FA9F8" aria-hidden="true">2</span><h3><span class="sr">Passo 2: </span>Ative o teste</h3><p>Toque no botão para <b>se tornar testador</b>. Se aparecer que o app não está disponível, confira o passo 1 e tente de novo em alguns minutos.</p><a class="acao" href="https://play.google.com/apps/testing/br.com.zappy.tv" target="_blank" rel="noopener">Ativar o teste<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-<li class="passo"><span class="num" style="background:#5DC3F1" aria-hidden="true">3</span><h3><span class="sr">Passo 3: </span>Instale pela Google Play</h3><p>No celular, toque em <b>Instalar</b>. Durante o teste o app não aparece na busca da Play, use este botão.</p><a class="acao" href="https://play.google.com/store/apps/details?id=br.com.zappy.tv" target="_blank" rel="noopener">Abrir na Google Play<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-<li class="passo"><span class="num" style="background:#22D3EE" aria-hidden="true">4</span><h3><span class="sr">Passo 4: </span>Use por 14 dias e conte o que achou</h3><p>Deixe o app instalado e use quando puder. No fim, responda o formulário (2 minutos) e informe seu e-mail para receber os 6 meses.</p><a class="acao" href="https://docs.google.com/forms/d/e/1FAIpQLScy9EVdOFXbO2wz2-LaSt-XoAJ40fqv3DfZshWJTjprOZ8nsA/viewform" target="_blank" rel="noopener">Responder o formulário<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+<li class="passo"><span class="num" style="background:#A78BFA" aria-hidden="true">1</span><h3><span class="sr">Passo 1: </span>Entre no grupo</h3><p>Toque em <b>Participar do grupo</b>. É isso que libera o teste.</p><a class="acao" href="https://groups.google.com/g/testadores-zappy-tv" target="_blank" rel="noopener">Entrar no grupo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+<li class="passo"><span class="num" style="background:#5DC3F1" aria-hidden="true">2</span><h3><span class="sr">Passo 2: </span>Ative o teste</h3><p>Toque em <b>Tornar-se testador</b>. Use a mesma conta Google do grupo.</p><a class="acao" href="https://play.google.com/apps/testing/br.com.zappy.tv" target="_blank" rel="noopener">Ativar o teste<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+<li class="passo"><span class="num" style="background:#22D3EE" aria-hidden="true">3</span><h3><span class="sr">Passo 3: </span>Instale</h3><p>Toque em <b>Instalar</b>. O app não aparece na busca da Play durante o teste.</p><a class="acao" href="https://play.google.com/store/apps/details?id=br.com.zappy.tv" target="_blank" rel="noopener">Abrir na Google Play<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
 </ol>
-<div class="cartao dica"><h2>Vai instalar na TV?</h2><p>Abra o botão do passo 3 no computador ou no celular, entre com a mesma conta Google da TV, toque em <b>Instalar</b> e escolha a sua TV na lista de aparelhos. Em poucos minutos o Zappy TV aparece na TV.</p></div>
-<p class="alerta" role="note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F5B84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:1px"><path d="M12 3 2 20h20L12 3zM12 10v4M12 17.5v.01"/></svg><span>Não desinstale o app nem saia do grupo antes dos 14 dias. A Google só conta quem continua no teste.</span></p>
+<p class="alerta" role="note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F5B84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:1px"><path d="M12 3 2 20h20L12 3zM12 10v4M12 17.5v.01"/></svg><span>Fique com o app e no grupo por 14 dias. No fim, você recebe pelo grupo o formulário para ganhar os 6 meses.</span></p>
 </section>
 
 <section class="caixa secao" aria-labelledby="faq" style="padding-top:8px">
 <h2 class="grande" id="faq">Dúvidas</h2>
 <div>
 <details><summary>O app vem com canais?</summary><p>Não. O Zappy TV é um reprodutor. Para testar, use a lista M3U ou o acesso Xtream do provedor que você já contrata.</p></details>
-<details><summary>O link diz que o app não está disponível</summary><p>Quase sempre falta entrar no grupo (passo 1) ou a conta é outra. Confira se a conta do grupo é a mesma da Play Store e espere alguns minutos.</p></details>
-<details><summary>Não acho o app na busca da Play</summary><p>É normal durante o teste. Use o botão do passo 3, que leva direto à página do app.</p></details>
-<details><summary>Vou pagar alguma coisa?</summary><p>Não. O app é grátis para baixar e o teste não cobra nada. Os 6 meses da versão completa são liberados no e-mail que você informar no formulário, depois do teste.</p></details>
-<details><summary>Posso sair do teste?</summary><p>Pode, quando quiser, pelo link do passo 2. Só lembre que a recompensa vale para quem fica os 14 dias.</p></details>
+<details><summary>Como instalo na TV?</summary><p>Abra o botão do passo 3 no celular ou no computador, com a mesma conta Google da TV, toque em <b>Instalar</b> e escolha a TV na lista de aparelhos. Fire TV ainda não participa, porque instala pela Amazon.</p></details>
+<details><summary>Diz que o app não está disponível</summary><p>Quase sempre falta o passo 1, ou a conta é outra. Confira se a conta do grupo é a mesma da Play Store e espere alguns minutos.</p></details>
+<details><summary>Vou pagar alguma coisa?</summary><p>Não. O teste é grátis, e os 6 meses (em até 5 aparelhos) são liberados no e-mail que você informar no formulário.</p></details>
+<details><summary>Já passei dos 14 dias</summary><p><a class="link" href="https://docs.google.com/forms/d/e/1FAIpQLScy9EVdOFXbO2wz2-LaSt-XoAJ40fqv3DfZshWJTjprOZ8nsA/viewform" target="_blank" rel="noopener">Responda o formulário aqui</a> e informe seu e-mail para receber os 6 meses.</p></details>
 </div>
 <p class="contato">Outra dúvida? Escreva para <a href="mailto:fabiofish@gmail.com">o desenvolvedor</a>.</p>
 </section>
@@ -146,6 +131,12 @@ footer nav a{color:var(--suave)}
 <span>© 2026 Zappy TV. Todos os direitos reservados.</span>
 </div>
 </footer>
+<script>
+// Navegador interno do Instagram/Facebook não tem login do Google: oferece abrir no Chrome.
+(function(){var u=navigator.userAgent;if(!/FBAN|FBAV|FB_IAB|Instagram/i.test(u))return;var l=location,a=document.getElementById("abrir-chrome");document.getElementById("inapp").hidden=false;
+if(/Android/i.test(u))a.href="intent://"+l.host+l.pathname+l.search+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(l.href)+";end";
+else{a.textContent="Copiar o link";a.addEventListener("click",function(e){e.preventDefault();try{navigator.clipboard.writeText(l.href);a.textContent="Link copiado. Cole no navegador."}catch(_){}})}})();
+</script>
 <!-- Contador de acessos (temporário, 08/12): só soma +1 por passo e por dia no servidor do Zappy, sem IP nem cookie. Robôs e pré-carregamentos não contam. Veja o README. -->
 <script>
 (function(){var u="https://iptv-licencas-fxz6sddhfa-uk.a.run.app/contador/teste-pt/",o=/[?&](fbclid|utm_source)=/.test(location.search)?"anuncio":"outros",f={},v=0;
