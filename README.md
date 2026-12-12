@@ -52,6 +52,13 @@ Os botões das lojas estão como "Em breve" (um `<span class="... breve">`). Em 
 2. Tire a palavra `breve` da classe e a etiqueta (`Em breve`, `Coming soon`, `Muy pronto`).
 3. Quando todos estiverem publicados, apague a frase "Google Play e Amazon em breve." do topo (e a de cada idioma).
 
+**Google Play durante o teste fechado (desde 12/12/2026):** os botões da Google Play (topo e cartões de Android TV e
+celular na seção `#download`) levam à página de testadores do idioma (`/teste/`, `/en/test/`, `/es/prueba/`), com o
+texto "Participar do teste" / "Join the test" / "Participar en la prueba". A frase do topo diz que a Play está em
+teste fechado. Quando o app ficar público, troque o `href` pelo link da Play abaixo (com `target="_blank" rel="noopener"`),
+volte o texto para "Google Play" e ajuste a frase do topo. Os acessos vindos do site entram no contador como `outros`
+(sem `utm_source`, que o contador conta como anúncio).
+
 Links:
 - Google Play (TV e celular): `https://play.google.com/store/apps/details?id=br.com.zappy.tv`
 - Amazon Appstore (Fire TV): o link da ficha, quando existir. **Sem preço nem "assine" perto dele** (regra da Amazon).
