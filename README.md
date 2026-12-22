@@ -26,6 +26,7 @@ Não tem build nem dependência: é HTML e CSS puros. Para ver no PC, abra o `in
 | `LICENCAS.md` | Licença da fonte |
 | `teste/`, `en/test/`, `es/prueba/` | Página temporária dos testadores (veja abaixo) |
 | `enviar/` | Endereço curto que a TV mostra em "Receber pelo celular": redireciona para `/enviar` do servidor, com o código `?c=` (noindex, fora do sitemap) |
+| `ativar/` | Endereço curto citado na central de ajuda (Ativar uma TV): redireciona para `/ativar` do servidor, com o código `?c=` (noindex, fora do sitemap) |
 | `en/`, `es/` | As mesmas páginas em inglês e espanhol (`index.html`, `termos.html`, `licencas.html`) |
 
 ## Idiomas
