@@ -24,7 +24,7 @@ Não tem build nem dependência: é HTML e CSS puros. Para ver no PC, abra o `in
 | `assets/compartilhar.jpg` | Imagem que aparece ao compartilhar o link (1200x630) |
 | `robots.txt`, `.nojekyll` | Para buscadores, e para o Pages servir os arquivos como estão |
 | `LICENCAS.md` | Licença da fonte |
-| `teste/`, `en/test/`, `es/prueba/` | Página temporária dos testadores (veja abaixo) |
+| `teste/`, `en/test/`, `es/prueba/` | Endereços da antiga página de testadores: redirecionam para a página inicial (veja abaixo) |
 | `enviar/` | Endereço curto que a TV mostra em "Receber pelo celular": redireciona para `/enviar` do servidor, com o código `?c=` (noindex, fora do sitemap) |
 | `ativar/` | Endereço curto citado na central de ajuda (Ativar uma TV): redireciona para `/ativar` do servidor, com o código `?c=` (noindex, fora do sitemap) |
 | `en/`, `es/` | As mesmas páginas em inglês e espanhol (`index.html`, `termos.html`, `licencas.html`) |
@@ -53,12 +53,9 @@ Os botões das lojas estão como "Em breve" (um `<span class="... breve">`). Em 
 2. Tire a palavra `breve` da classe e a etiqueta (`Em breve`, `Coming soon`, `Muy pronto`).
 3. Quando todos estiverem publicados, apague a frase "Google Play e Amazon em breve." do topo (e a de cada idioma).
 
-**Google Play durante o teste fechado (desde 12/12/2026):** os botões da Google Play (topo e cartões de Android TV e
-celular na seção `#download`) levam à página de testadores do idioma (`/teste/`, `/en/test/`, `/es/prueba/`), com o
-texto "Participar do teste" / "Join the test" / "Participar en la prueba". A frase do topo diz que a Play está em
-teste fechado. Quando o app ficar público, troque o `href` pelo link da Play abaixo (com `target="_blank" rel="noopener"`),
-volte o texto para "Google Play" e ajuste a frase do topo. Os acessos vindos do site entram no contador como `outros`
-(sem `utm_source`, que o contador conta como anúncio).
+**Google Play (desde 22/12/2026):** os botões da Google Play voltaram para "Em breve", sem link. Quando o app ficar
+público, siga os passos acima e ajuste também o guia Instalar (`ajuda/instalar/`, `en/help/install/`,
+`es/ayuda/instalar/`), que diz que o app chega em breve à Google Play.
 
 Links:
 - Google Play (TV e celular): `https://play.google.com/store/apps/details?id=br.com.zappy.tv`
@@ -76,25 +73,12 @@ Links:
 - Privacidade e Excluir conta ficam no servidor de licenças; se o servidor ganhar um subdomínio (ex.: api.zappytv.app.br),
   atualizar esses links nas páginas das três pastas.
 
-## Página dos testadores (temporária)
+## Página dos testadores (retirada em 22/12/2026)
 
-Durante o teste fechado da Google Play existe uma página só para quem recebe o convite:
-`/teste/` (português), `/en/test/` (inglês) e `/es/prueba/` (espanhol). Ela fica **fora do Google**
-(`noindex`), fora do `sitemap.xml` e fora do menu. Os links (grupo, ativar teste, Play e formulário) estão
-nos três `index.html`; se algum mudar, troque nos três.
+`/teste/`, `/en/test/` e `/es/prueba/` só redirecionam para a página inicial do idioma (`noindex`), porque anúncios,
+e-mails e posts antigos ainda apontam para esses endereços. Nenhuma página do site leva a eles. O contador de acessos
+saiu junto com a página, então o funil do Painel do dono para de crescer.
 
-A página é enxuta de propósito (09/12/2026): três passos com botão logo na primeira tela, e o formulário dos
-14 dias fica nas Dúvidas ("Já passei dos 14 dias"). No 14º dia, mande o link do formulário por e-mail ao grupo.
-Quem abre pelo navegador interno do Instagram ou do Facebook vê um aviso com o botão **Abrir no Chrome**
-(nesse navegador não há login do Google, e o grupo e o teste pedem login).
-
-**Contador de acessos (funil, desde 08/12/2026):** um script pequeno no fim das três páginas avisa o servidor
-de licenças (`POST /contador/teste-pt/{passo}`, `-en`, `-es`) quando a página aparece de fato na tela (`visita`),
-quando fica 10 s visível (`leu`) e quando a pessoa toca em cada botão (`grupo`, `ativar`, `play`, `formulario`),
-uma vez por abertura. Link com `fbclid`/`utm_source` conta como "anúncio". Robôs e pré-carregamentos não contam.
-Os números aparecem no Painel do dono (`/painel` no servidor). Não guarda IP nem cookie. Para desligar,
-apague o `<script>` do fim das três páginas.
-
-**Depois do lançamento:** substitua o conteúdo dos três arquivos por um redirecionamento para a página
-inicial do mesmo idioma (por exemplo `<meta http-equiv="refresh" content="0; url=/">` com `noindex`),
-para quem tiver o link antigo não cair numa página desatualizada.
+Para trazer a página de volta, com o contador:
+`git checkout f1f9b97 -- teste/index.html en/test/index.html es/prueba/index.html`.
+Os botões e a frase do topo estão no commit `f1b7079`; o texto antigo do guia Instalar, no `f1f9b97`.
