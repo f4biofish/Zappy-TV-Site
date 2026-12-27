@@ -63,8 +63,6 @@ h1{font-weight:800;font-size:clamp(38px,4.4vw,60px);line-height:1.04;letter-spac
 .loja.principal{background:var(--ciano);border-color:var(--ciano);color:var(--fundo)}
 .loja.principal small{color:var(--fundo)}
 .nota{font-size:13px;color:var(--fraco)}
-.breve{opacity:.55;cursor:default}
-.etiqueta{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;border-radius:6px;padding:1px 6px;margin-left:4px}
 .telas{flex:1 1 500px;min-width:0;position:relative;padding-bottom:56px}
 .tv{background:#05040A;border:1px solid #2A2645;border-radius:16px;padding:10px;box-shadow:0 40px 90px rgba(0,0,0,.55)}
 .tv img{border-radius:8px;width:100%}
@@ -124,7 +122,6 @@ h3{font-size:21px;font-weight:600}
 .acao{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;white-space:nowrap;flex-wrap:wrap;max-width:100%;background:var(--ciano);color:var(--fundo);font-weight:600;padding:12px 20px;border-radius:12px;min-height:48px}
 .hash{font-size:12px;color:var(--fraco);margin-top:6px}.hash code{font-family:ui-monospace,Consolas,monospace;word-break:break-all;color:var(--suave)}
 .acao.contorno{background:none;border:1px solid #4A4570;color:var(--texto)}
-.acao.breve{background:none;border:1px dashed #4A4570;color:var(--suave);opacity:1}
 /* Idiomas */
 .idiomas{display:flex;gap:4px;font-size:13px;font-weight:600;letter-spacing:.04em}.idiomas a{color:var(--fraco);padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}.idiomas a[aria-current]{color:var(--texto)}
 /* Celular: logo, idiomas e o botão não cabem numa linha; os botões de baixar já aparecem logo abaixo. */
@@ -187,16 +184,12 @@ footer nav a{color:var(--suave)}
 <h1>Your playlist, organized <span class="degrade">the way it should be.</span></h1>
 <p class="lead">Open your M3U playlist or sign in to your Xtream server and see everything sorted into live TV, guide, movies and series. Light even on basic devices, with everything synced between your TV, phone and PC.</p>
 <div class="fortes" aria-label="Highlights"><a href="#diferenciais"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></svg>Light even on a Fire Stick</a><a href="#diferenciais"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4"/></svg>Syncs TV, phone and PC</a></div>
-<!--
-  LINKS DAS LOJAS: enquanto o app não estiver publicado, cada botão é um <span class="... breve">.
-  Quando publicar, troque o <span> por <a href="LINK" target="_blank" rel="noopener"> e tire "breve" e a etiqueta.
-  Os mesmos links se repetem na seção #download. Veja o README.
--->
+<!-- LINKS DAS LOJAS: os mesmos links se repetem na seção #download, nos três idiomas. Veja o README. -->
 <div class="botoes">
-<span class="loja principal breve" aria-disabled="true">
+<a class="loja principal" href="https://play.google.com/store/apps/details?id=br.com.zappy.tv" target="_blank" rel="noopener">
 <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><use href="#i-play"/></svg>
 <span><small>TV and phone</small><b>Google Play</b></span>
-</span>
+</a>
 <a class="loja" href="https://www.amazon.com/dp/B0HRVW7VX1" target="_blank" rel="noopener">
 <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-fire"/></svg>
 <span><small>Fire TV</small><b>Amazon Appstore</b></span>
@@ -206,7 +199,7 @@ footer nav a{color:var(--suave)}
 <span><small>Download for</small><b>Windows</b></span>
 </a>
 </div>
-<p class="nota"><b>Google Play coming soon.</b> Zappy TV is a player: it doesn't include any channels or content.</p>
+<p class="nota">Zappy TV is a player: it doesn't include any channels or content.</p>
 </div>
 
 <div class="telas">
@@ -329,7 +322,7 @@ footer nav a{color:var(--suave)}
 <div class="plat">
 <svg width="34" height="34" fill="none" stroke="#F4F3FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-tv"/></svg>
 <div><h3>Android TV and Google TV</h3><p>Installation and automatic updates through Google Play.</p></div>
-<span class="acao breve" aria-disabled="true">Google Play <span class="etiqueta">Coming soon</span></span>
+<a class="acao" href="https://play.google.com/store/apps/details?id=br.com.zappy.tv" target="_blank" rel="noopener">Google Play</a>
 </div>
 <div class="plat">
 <svg width="34" height="34" fill="none" stroke="#F4F3FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-fire"/></svg>
@@ -339,7 +332,7 @@ footer nav a{color:var(--suave)}
 <div class="plat">
 <svg width="34" height="34" fill="none" stroke="#F4F3FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-cel"/></svg>
 <div><h3>Android phone</h3><p>Android 7.0 or newer, through Google Play.</p></div>
-<span class="acao breve" aria-disabled="true">Google Play <span class="etiqueta">Coming soon</span></span>
+<a class="acao" href="https://play.google.com/store/apps/details?id=br.com.zappy.tv" target="_blank" rel="noopener">Google Play</a>
 </div>
 <div class="plat">
 <svg width="34" height="34" fill="none" stroke="#F4F3FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-pc"/></svg>
