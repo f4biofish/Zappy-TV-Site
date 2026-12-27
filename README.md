@@ -59,7 +59,8 @@ público, siga os passos acima e ajuste também o guia Instalar (`ajuda/instalar
 
 Links:
 - Google Play (TV e celular): `https://play.google.com/store/apps/details?id=br.com.zappy.tv`
-- Amazon Appstore (Fire TV): o link da ficha, quando existir. **Sem preço nem "assine" perto dele** (regra da Amazon).
+- Amazon Appstore (Fire TV): o link da ficha, quando existir. **Sem preço nem "assine" perto dele** (regra da Amazon). Por isso o cartão da Fire TV leva a
+  "Como ativar a versão completa", e só o do Windows leva ao guia Como assinar.
 - Windows: `https://github.com/f4biofish/Zappy-TV-Site/releases/latest/download/ZappyTV-windows.msi`
   (o MSI vai como arquivo de um Release deste repositório, sempre com esse nome, tag `windows-vX.Y.Z`).
   Revisão feita em 21/11/2026: o avcodec do VLC 3.0.21 é "LGPL version 2.1 or later". Ao trocar a versão do VLC,
