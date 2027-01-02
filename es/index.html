@@ -63,8 +63,6 @@ h1{font-weight:800;font-size:clamp(38px,4.4vw,60px);line-height:1.04;letter-spac
 .loja.principal{background:var(--ciano);border-color:var(--ciano);color:var(--fundo)}
 .loja.principal small{color:var(--fundo)}
 .nota{font-size:13px;color:var(--fraco)}
-.breve{opacity:.55;cursor:default}
-.etiqueta{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;border-radius:6px;padding:1px 6px;margin-left:4px}
 .telas{flex:1 1 500px;min-width:0;position:relative;padding-bottom:56px}
 .tv{background:#05040A;border:1px solid #2A2645;border-radius:16px;padding:10px;box-shadow:0 40px 90px rgba(0,0,0,.55)}
 .tv img{border-radius:8px;width:100%}
@@ -124,7 +122,6 @@ h3{font-size:21px;font-weight:600}
 .acao{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;white-space:nowrap;flex-wrap:wrap;max-width:100%;background:var(--ciano);color:var(--fundo);font-weight:600;padding:12px 20px;border-radius:12px;min-height:48px}
 .hash{font-size:12px;color:var(--fraco);margin-top:6px}.hash code{font-family:ui-monospace,Consolas,monospace;word-break:break-all;color:var(--suave)}
 .acao.contorno{background:none;border:1px solid #4A4570;color:var(--texto)}
-.acao.breve{background:none;border:1px dashed #4A4570;color:var(--suave);opacity:1}
 /* Idiomas */
 .idiomas{display:flex;gap:4px;font-size:13px;font-weight:600;letter-spacing:.04em}.idiomas a{color:var(--fraco);padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}.idiomas a[aria-current]{color:var(--texto)}
 /* Celular: logo, idiomas e o botão não cabem numa linha; os botões de baixar já aparecem logo abaixo. */
@@ -187,16 +184,12 @@ footer nav a{color:var(--suave)}
 <h1>Tu lista, organizada <span class="degrade">como debe ser.</span></h1>
 <p class="lead">Abre tu lista M3U o inicia sesión en tu servidor Xtream y ve todo separado en TV en vivo, guía, películas y series. Ligero incluso en dispositivos sencillos y con todo sincronizado entre la TV, el celular y la PC.</p>
 <div class="fortes" aria-label="Puntos fuertes"><a href="#diferenciais"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></svg>Ligero incluso en el Fire Stick</a><a href="#diferenciais"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4"/></svg>Sincroniza TV, celular y PC</a></div>
-<!--
-  LINKS DAS LOJAS: enquanto o app não estiver publicado, cada botão é um <span class="... breve">.
-  Quando publicar, troque o <span> por <a href="LINK" target="_blank" rel="noopener"> e tire "breve" e a etiqueta.
-  Os mesmos links se repetem na seção #download. Veja o README.
--->
+<!-- LINKS DAS LOJAS: os mesmos links se repetem na seção #download, nos três idiomas. Veja o README. -->
 <div class="botoes">
-<span class="loja principal breve" aria-disabled="true">
+<a class="loja principal" href="https://play.google.com/store/apps/details?id=br.com.zappy.tv" target="_blank" rel="noopener">
 <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><use href="#i-play"/></svg>
 <span><small>TV y celular</small><b>Google Play</b></span>
-</span>
+</a>
 <a class="loja" href="https://www.amazon.com/dp/B0HRVW7VX1" target="_blank" rel="noopener">
 <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-fire"/></svg>
 <span><small>Fire TV</small><b>Amazon Appstore</b></span>
@@ -206,7 +199,7 @@ footer nav a{color:var(--suave)}
 <span><small>Descargar para</small><b>Windows</b></span>
 </a>
 </div>
-<p class="nota"><b>Google Play muy pronto.</b> Zappy TV es un reproductor: no incluye canales ni contenido.</p>
+<p class="nota">Zappy TV es un reproductor: no incluye canales ni contenido.</p>
 </div>
 
 <div class="telas">
@@ -329,21 +322,21 @@ footer nav a{color:var(--suave)}
 <div class="plat">
 <svg width="34" height="34" fill="none" stroke="#F4F3FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-tv"/></svg>
 <div><h3>Android TV y Google TV</h3><p>Instalación y actualizaciones automáticas por Google Play.</p></div>
-<span class="acao breve" aria-disabled="true">Google Play <span class="etiqueta">Muy pronto</span></span>
+<a class="acao" href="https://play.google.com/store/apps/details?id=br.com.zappy.tv" target="_blank" rel="noopener">Google Play</a>
 </div>
 <div class="plat">
 <svg width="34" height="34" fill="none" stroke="#F4F3FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-fire"/></svg>
-<div><h3>Fire TV</h3><p>Fire TV Stick y televisores con Fire TV, por la Amazon Appstore.</p></div>
+<div><h3>Fire TV</h3><p>Fire TV Stick y televisores con Fire TV, por la Amazon Appstore.</p><a class="link" href="/es/ayuda/activar-y-dispositivos/">Cómo activar la versión completa</a></div>
 <a class="acao" href="https://www.amazon.com/dp/B0HRVW7VX1" target="_blank" rel="noopener">Amazon Appstore</a>
 </div>
 <div class="plat">
 <svg width="34" height="34" fill="none" stroke="#F4F3FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-cel"/></svg>
 <div><h3>Celular Android</h3><p>Android 7.0 o más reciente, por Google Play.</p></div>
-<span class="acao breve" aria-disabled="true">Google Play <span class="etiqueta">Muy pronto</span></span>
+<a class="acao" href="https://play.google.com/store/apps/details?id=br.com.zappy.tv" target="_blank" rel="noopener">Google Play</a>
 </div>
 <div class="plat">
 <svg width="34" height="34" fill="none" stroke="#F4F3FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-pc"/></svg>
-<div><h3>Windows</h3><p>Windows 10 u 11 (64 bits). Versión 0.1.11, instalador .msi de 96 MB.</p><a class="link" href="#instalar-windows">Cómo instalar en Windows</a><p class="hash">SHA-256: <code>85762ac459ae24b67f74632580c19a17056c3260e9b1a8b2aaeb873a2c8bfde6</code></p></div>
+<div><h3>Windows</h3><p>Windows 10 u 11 (64 bits). Versión 0.1.11, instalador .msi de 96 MB.</p><a class="link" href="#instalar-windows">Cómo instalar en Windows</a><a class="link" href="/es/ayuda/suscribirse/">Para suscribirte, usa la app Android. Mira cómo</a><p class="hash">SHA-256: <code>85762ac459ae24b67f74632580c19a17056c3260e9b1a8b2aaeb873a2c8bfde6</code></p></div>
 <a class="acao" href="https://github.com/f4biofish/Zappy-TV-Site/releases/latest/download/ZappyTV-windows.msi"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-baixar"/></svg>Descargar para Windows</a>
 </div>
 </div>
@@ -357,6 +350,7 @@ footer nav a{color:var(--suave)}
 <details><summary>¿Qué formatos de lista acepta?</summary><p>Listas M3U (por enlace o archivo) y acceso a servidores Xtream (servidor, usuario y contraseña). También lee la guía de programación (XMLTV).</p></details>
 <details><summary>¿En qué dispositivos funciona?</summary><p>Android TV y Google TV, Fire TV, celulares con Android 7.0 o más reciente y computadoras con Windows 10 u 11 (64 bits).</p></details>
 <details><summary>¿La app es gratis?</summary><p>Pruebas todo gratis durante 7 días. Después, la app sigue gratis con algunas funciones limitadas (aparecen con un candado). La versión completa libera todo en hasta 5 dispositivos. Detalles en los <a href="termos.html">Términos de uso</a>.</p></details>
+<details><summary>¿Cómo me suscribo para usarla en la PC o en la Fire TV?</summary><p>Por ahora, la suscripción se hace en la app Zappy TV para Android (celular, Google TV o Android TV), por Google Play. Después, en la PC o la Fire TV, abre Mi licencia &gt; Activar con mi cuenta e inicia sesión con la misma cuenta, sin pagar de nuevo. El paso a paso está en <a href="/es/ayuda/suscribirse/">Cómo suscribirse a la versión completa</a>.</p></details>
 <details id="instalar-windows"><summary>Windows avisó de un "editor desconocido". ¿Es seguro?</summary><p>El instalador aún no tiene firma digital, por eso Windows muestra ese aviso. Haz clic en "Más información" y luego en "Ejecutar de todas formas". Si quieres comprobar el archivo, compara el código SHA-256 que aparece en la tarjeta de Windows con el resultado del comando <code>Get-FileHash ZappyTV-windows.msi</code> en PowerShell.</p></details>
 <details><summary>¿Cómo sincronizo los favoritos entre dispositivos?</summary><p>En la versión completa, ve a Configuración &gt; Sincronización, pon los dispositivos en el mismo grupo y activa Favoritos, Seguir viendo o Últimos canales. El paso a paso está en la página <a href="sincronizacion/">Sincronización entre dispositivos</a>.</p></details>
 <details><summary>¿Cómo elimino mi cuenta?</summary><p>En la app, en Mi licencia, o en la página <a href="https://iptv-licencas-fxz6sddhfa-uk.a.run.app/excluir-conta?lang=es">Eliminar cuenta</a>.</p></details>

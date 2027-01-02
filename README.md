@@ -43,23 +43,16 @@ quem chega escolhe no seletor "PT · EN · ES" do topo, e o Google mostra cada v
   e acrescente ao `sitemap.xml`.
 - As imagens das telas são as mesmas nos três idiomas (o app aparece em português).
 
-## Quando um app for publicado
+## Links das lojas
 
-Os botões das lojas estão como "Em breve" (um `<span class="... breve">`). Em `index.html`, `en/index.html` e
-`es/index.html`, em dois lugares de cada (topo da página e seção `#download`):
-
-1. Troque o `<span ... aria-disabled="true">` por `<a href="LINK" target="_blank" rel="noopener">`
-   (e o `</span>` de fechamento por `</a>`).
-2. Tire a palavra `breve` da classe e a etiqueta (`Em breve`, `Coming soon`, `Muy pronto`).
-3. Quando todos estiverem publicados, apague a frase "Google Play e Amazon em breve." do topo (e a de cada idioma).
-
-**Google Play (desde 22/12/2026):** os botões da Google Play voltaram para "Em breve", sem link. Quando o app ficar
-público, siga os passos acima e ajuste também o guia Instalar (`ajuda/instalar/`, `en/help/install/`,
-`es/ayuda/instalar/`), que diz que o app chega em breve à Google Play.
+Os botões ficam em `index.html`, `en/index.html` e `es/index.html`, em dois lugares de cada (topo da página e seção
+`#download`). O guia Instalar da ajuda também leva às fichas; o texto dele é gerado no repositório do app
+(`scripts/site-ajuda/`). Se um app sair de uma loja, o histórico do git tem a versão "Em breve" dos botões (commit `ef6509e`).
 
 Links:
 - Google Play (TV e celular): `https://play.google.com/store/apps/details?id=br.com.zappy.tv`
-- Amazon Appstore (Fire TV): o link da ficha, quando existir. **Sem preço nem "assine" perto dele** (regra da Amazon).
+- Amazon Appstore (Fire TV): `https://www.amazon.com/dp/B0HRVW7VX1`. **Sem preço nem "assine" perto dele** (regra da Amazon). Por isso o cartão da Fire TV leva a
+  "Como ativar a versão completa", e só o do Windows leva ao guia Como assinar.
 - Windows: `https://github.com/f4biofish/Zappy-TV-Site/releases/latest/download/ZappyTV-windows.msi`
   (o MSI vai como arquivo de um Release deste repositório, sempre com esse nome, tag `windows-vX.Y.Z`).
   Revisão feita em 21/11/2026: o avcodec do VLC 3.0.21 é "LGPL version 2.1 or later". Ao trocar a versão do VLC,
